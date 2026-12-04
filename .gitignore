@@ -1,0 +1,57 @@
+# Secrets, keys, tokens
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+*.token
+.token
+secrets.*
+credentials.*
+.netrc
+.npmrc
+
+# Build output
+build/
+dist/
+out/
+*.shell-extension.zip
+gschemas.compiled
+*.gresource
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Caches, logs, temp
+.cache/
+.eslintcache
+coverage/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+.directory
+.Trash-*
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local agent settings
+.claude/settings.local.json
+CLAUDE.local.md
